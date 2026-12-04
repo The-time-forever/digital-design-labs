@@ -14,3 +14,18 @@
 *.xlsx  filter=lfs diff=lfs merge=lfs -text
 # 压缩包
 *.zip   filter=lfs diff=lfs merge=lfs -text
+
+# ===== GitHub Linguist：Vivado / SDK 生成物 =====
+其他/key_ctrl_led/key_ctrl_led.sdk/system_wrapper_hw_platform_0/** linguist-generated=true
+其他/key_ctrl_led/key_ctrl_led.sdk/system_wrapper.hdf linguist-generated=true
+其他/key_ctrl_led/key_ctrl_led.sdk/key_ctrl_led_bsp/** linguist-generated=true
+其他/key_ctrl_led/key_ctrl_led.srcs/sources_1/bd/system/** linguist-generated=true
+实验2/anime_music_player/anime_music_player.srcs/sources_1/ip/** linguist-generated=true
+
+# Block Design 和 IP 配置是工程输入。
+其他/key_ctrl_led/key_ctrl_led.srcs/sources_1/bd/system/system.bd -linguist-generated
+其他/key_ctrl_led/key_ctrl_led.srcs/sources_1/bd/system/ip/*/*.xci -linguist-generated
+实验2/anime_music_player/anime_music_player.srcs/sources_1/ip/*/*.xci -linguist-generated
+
+# ===== GitHub Linguist：第三方 ACZ702 板卡库 =====
+其他/key_ctrl_led/key_ctrl_led.sdk/key_ctrl_led/ACZ702_Lib/** linguist-vendored=true
